@@ -25,7 +25,8 @@ a{color:var(--ac)}
 @media(max-width:640px){main{margin:0;padding:24px 18px}.sk{grid-template-columns:1fr}}
 @media print{body{background:#fff}main{margin:0;box-shadow:none;padding:0}}
 </style></head>
-<body><main>
+<body>
+<main>
 <h1>Md Sharif Bin Mostafa</h1>
 <p class="role">Network and Systems Engineer</p>
 <p class="contact">Dhaka, Bangladesh | <a href="tel:+8801848307506">+8801848307506</a> | <a href="mailto:send2engr.sharif@gmail.com">send2engr.sharif@gmail.com</a></p>
@@ -96,4 +97,23 @@ a{color:var(--ac)}
 
 <h2>Referees</h2>
 <p>Available on request.</p>
-</main></body></html>
+</main>
+  
+<!-- ==== Right Button Disable ==== -->	
+<script>
+document.addEventListener('contextmenu', e => e.preventDefault());
+
+document.addEventListener('keydown', function(e) {
+    if (
+        e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) ||
+        (e.ctrlKey && e.key.toUpperCase() === 'U')
+    ) {
+        e.preventDefault();
+        return false;
+    }
+});
+</script>
+  
+</body>
+</html>
